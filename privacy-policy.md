@@ -1,3 +1,8 @@
+---
+permalink: /privacy-policy
+title: Feedwale Privacy Policy
+---
+
 # Feedwale Privacy Policy
 
 _Last updated: November 29, 2026_
