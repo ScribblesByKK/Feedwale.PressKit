@@ -44,3 +44,4 @@ footer a{color:var(--muted);margin-right:16px}
 @media (hover:none){.nav{display:none}}
 @media (prefers-reduced-motion:no-preference){.track{scroll-behavior:smooth}}
 .grid{margin-top:32px}
+.doc h1,.doc h2{line-height:1.25}
