@@ -11,19 +11,15 @@ header.top img{width:36px;height:36px;flex:none}
 header.top strong{font-size:1.15rem}
 header.top nav{margin-left:auto;display:flex;gap:18px}
 header.top nav a{color:var(--muted);text-decoration:none}
-.hero{text-align:center;padding:56px 0 32px}
+.hero{text-align:center;padding:56px 0 28px}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:0 0 14px}
 .hero p{color:var(--muted);max-width:620px;margin:0 auto 26px;font-size:1.15rem}
 .btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:600}
 @media (prefers-color-scheme:dark){.btn{color:#0b1b2b}}
-.shot{width:100%;border-radius:12px;border:1px solid var(--line);margin:28px 0 8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:40px 0}
 .card{background:var(--card);border-radius:12px;padding:20px}
 .card h3{margin:0 0 6px;font-size:1.05rem}
 .card p{margin:0;color:var(--muted);font-size:.97rem}
-h2{margin:56px 0 8px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:16px}
-.gallery img{width:100%;border-radius:10px;border:1px solid var(--line)}
 footer{border-top:1px solid var(--line);margin-top:64px;padding:24px 0;color:var(--muted);font-size:.93rem}
 footer a{color:var(--muted);margin-right:16px}
 .wrap.narrow{max-width:800px}
@@ -32,3 +28,18 @@ footer a{color:var(--muted);margin-right:16px}
 .doc code{background:var(--card);padding:.1em .35em;border-radius:4px}
 
 @media (max-width:560px){body{font-size:16px}.hero{padding:32px 0 20px}.grid{margin:28px 0}header.top nav{gap:14px;font-size:.95rem}.gallery{grid-template-columns:1fr}}
+
+.carousel{position:relative;margin:8px 0 0}
+.track{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:12px;border:1px solid var(--line)}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center}
+.slide img{width:100%}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:#000000a0;color:#fff;font-size:28px;line-height:1;cursor:pointer;opacity:0;transition:opacity .2s}
+.carousel:hover .nav,.nav:focus-visible{opacity:1}
+.prev{left:10px}.next{right:10px}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:12px}
+.dots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:var(--line);cursor:pointer}
+.dots button[aria-current="true"]{background:var(--accent)}
+@media (hover:none){.nav{display:none}}
+@media (prefers-reduced-motion:no-preference){.track{scroll-behavior:smooth}}
+.grid{margin-top:32px}
