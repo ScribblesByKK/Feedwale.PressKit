@@ -26,7 +26,8 @@ h2{margin:56px 0 8px}
 .gallery img{width:100%;border-radius:10px;border:1px solid var(--line)}
 footer{border-top:1px solid var(--line);margin-top:64px;padding:24px 0;color:var(--muted);font-size:.93rem}
 footer a{color:var(--muted);margin-right:16px}
-.doc{max-width:760px;padding-bottom:20px}
+.wrap.narrow{max-width:800px}
+.doc{padding-bottom:20px}
 .doc h1,.doc h2{border-bottom:1px solid var(--line);padding-bottom:.3em}
 .doc code{background:var(--card);padding:.1em .35em;border-radius:4px}
 
