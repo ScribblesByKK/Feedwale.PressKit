@@ -31,6 +31,7 @@ footer a{color:var(--muted);margin-right:16px}
 
 .carousel{position:relative;margin:8px 0 0}
 .track{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:12px;border:1px solid var(--line)}
+.track{transition:opacity .2s}
 .track::-webkit-scrollbar{display:none}
 .slide{flex:0 0 100%;scroll-snap-align:center}
 .slide img{width:100%}

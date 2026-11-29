@@ -7,9 +7,23 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   let i = 0, timer = null;
 
-  const show = (n) => { i = (n + slides.length) % slides.length; track.scrollTo({ left: i * track.clientWidth }); };
+  let busy = false, busyTimer = null;
+  const lock = (ms) => { busy = true; clearTimeout(busyTimer); busyTimer = setTimeout(() => { busy = false; }, ms); };
+  const go = (behavior) => track.scrollTo({ left: i * track.clientWidth, behavior });
+  const show = (n) => {
+    const next = (n + slides.length) % slides.length;
+    if (next === i) return;
+    const adjacent = Math.abs(next - i) === 1;
+    i = next; mark();
+    if (adjacent) { lock(700); go(reduce.matches ? 'instant' : 'smooth'); return; }
+    // Wrap-around or a far jump: fade out, jump instantly, fade in (no rewind through every slide).
+    lock(500);
+    track.style.opacity = '0';
+    setTimeout(() => { go('instant'); track.style.opacity = '1'; }, 200);
+  };
   const mark = () => dots.forEach((d, k) => d.setAttribute('aria-current', k === i));
   track.addEventListener('scroll', () => {
+    if (busy) return;
     const n = Math.round(track.scrollLeft / track.clientWidth);
     if (n !== i) { i = n; mark(); }
   }, { passive: true });
@@ -30,6 +44,6 @@
   root.addEventListener('focusout', start);
   root.addEventListener('touchstart', stop, { passive: true });
   document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
-  addEventListener('resize', () => track.scrollTo({ left: i * track.clientWidth }));
+  addEventListener('resize', () => go('instant'));
   mark(); start();
 })();
