@@ -9,17 +9,21 @@
 
   let busy = false, busyTimer = null;
   const lock = (ms) => { busy = true; clearTimeout(busyTimer); busyTimer = setTimeout(() => { busy = false; }, ms); };
-  const go = (behavior) => track.scrollTo({ left: i * track.clientWidth, behavior });
+  const go = (behavior) => {
+    const left = i * track.clientWidth;
+    if (behavior === 'smooth' && 'scrollBehavior' in track.style) { track.style.scrollBehavior = 'smooth'; track.scrollLeft = left; return; }
+    track.style.scrollBehavior = 'auto'; track.scrollLeft = left; track.style.scrollBehavior = '';
+  };
   const show = (n) => {
     const next = (n + slides.length) % slides.length;
     if (next === i) return;
     const adjacent = Math.abs(next - i) === 1;
     i = next; mark();
-    if (adjacent) { lock(700); go(reduce.matches ? 'instant' : 'smooth'); return; }
+    if (adjacent) { lock(700); go(reduce.matches ? 'auto' : 'smooth'); return; }
     // Wrap-around or a far jump: fade out, jump instantly, fade in (no rewind through every slide).
     lock(500);
     track.style.opacity = '0';
-    setTimeout(() => { go('instant'); track.style.opacity = '1'; }, 200);
+    setTimeout(() => { go('auto'); track.style.opacity = '1'; }, 200);
   };
   const mark = () => dots.forEach((d, k) => d.setAttribute('aria-current', k === i));
   track.addEventListener('scroll', () => {
@@ -44,6 +48,6 @@
   root.addEventListener('focusout', start);
   root.addEventListener('touchstart', stop, { passive: true });
   document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
-  addEventListener('resize', () => go('instant'));
+  addEventListener('resize', () => go('auto'));
   mark(); start();
 })();

@@ -3,7 +3,7 @@
 *{box-sizing:border-box}
 img{max-width:100%;height:auto;display:block}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;overflow-x:hidden;font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--fg)}
+body{margin:0;font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--fg)}
 a{color:var(--accent)}
 .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
 header.top{display:flex;align-items:center;gap:12px;padding:18px 0;flex-wrap:wrap}
@@ -29,12 +29,12 @@ footer a{color:var(--muted);margin-right:16px}
 
 @media (max-width:560px){body{font-size:16px}.hero{padding:32px 0 20px}.grid{margin:28px 0}header.top nav{gap:14px;font-size:.95rem}.gallery{grid-template-columns:1fr}}
 
-.carousel{position:relative;margin:8px 0 0}
-.track{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:12px;border:1px solid var(--line)}
+.carousel{position:relative;margin:8px 0 0;width:100%;max-width:100%;min-width:0}
+.track{list-style:none;margin:0;padding:0;width:100%;min-width:0;display:flex;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:12px;border:1px solid var(--line)}
 .track{transition:opacity .2s}
 .track::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:center}
-.slide img{width:100%}
+.slide{flex:0 0 100%;width:100%;min-width:0;max-width:100%;scroll-snap-align:center;scroll-snap-stop:always}
+.slide img{display:block;width:100%;max-width:100%;min-width:0;height:auto;aspect-ratio:16/9;object-fit:cover}
 .nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:#000000a0;color:#fff;font-size:28px;line-height:1;cursor:pointer;opacity:0;transition:opacity .2s}
 .carousel:hover .nav,.nav:focus-visible{opacity:1}
 .prev{left:10px}.next{right:10px}
@@ -42,6 +42,6 @@ footer a{color:var(--muted);margin-right:16px}
 .dots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:var(--line);cursor:pointer}
 .dots button[aria-current="true"]{background:var(--accent)}
 @media (hover:none){.nav{display:none}}
-@media (prefers-reduced-motion:no-preference){.track{scroll-behavior:smooth}}
+
 .grid{margin-top:32px}
 .doc h1,.doc h2{line-height:1.25}
