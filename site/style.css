@@ -14,8 +14,8 @@ header.top nav a{color:var(--muted);text-decoration:none}
 .hero{text-align:center;padding:56px 0 28px}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:0 0 14px}
 .hero p{color:var(--muted);max-width:620px;margin:0 auto 26px;font-size:1.15rem}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:600}
-@media (prefers-color-scheme:dark){.btn{color:#0b1b2b}}
+.store-badge{display:flex;justify-content:center;zoom:.7}
+@media (max-width:560px){.store-badge{zoom:.6}}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:40px 0}
 .card{background:var(--card);border-radius:12px;padding:20px}
 .card h3{margin:0 0 6px;font-size:1.05rem}
