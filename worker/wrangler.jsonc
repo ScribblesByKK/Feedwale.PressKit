@@ -1,0 +1,15 @@
+{
+  "name": "feedwale-report",
+  "main": "src/index.js",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "feedwale.kumarakrishnan.me/api/*", "zone_name": "kumarakrishnan.me" }],
+  "kv_namespaces": [{ "binding": "KV", "id": "ab0cc1a043d44bc589b2344be7831989" }],
+  "vars": {
+    "PUBLIC_REPO": "ScribblesByKK/Feedwale.PressKit",
+    "PRIVATE_REPO": "ScribblesByKK/netnewswire-windows",
+    "ATTACH_REPO": "ScribblesByKK/feedwale-attachments",
+    "ALLOWED_ORIGINS": "https://feedwale.kumarakrishnan.me",
+    "BLOCKED_IPS": ""
+  }
+}

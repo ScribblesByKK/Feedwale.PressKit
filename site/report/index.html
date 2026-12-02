@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report a problem or share an idea · Feedwale</title>
+<meta name="description" content="Report a bug, suggest a feature or ask a question about Feedwale. Attach screenshots or a short video, and choose whether the report stays private.">
+<link rel="icon" href="/AppIcon.ico">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap narrow">
+<header class="top">
+  <a class="brand" href="/"><img src="/AppIcon-64.png" alt="" width="36" height="36"><strong>Feedwale</strong></a>
+  <nav><a href="/#features">Features</a><a href="/privacy">Privacy</a><a href="/report/" aria-current="page">Support</a></nav>
+</header>
+<main class="report">
+  <h1>Report a problem or share an idea</h1>
+  <p class="lead">Tell us what happened. Everything is optional except a title and a short description. Prefer GitHub? <a href="https://github.com/ScribblesByKK/Feedwale.PressKit/issues/new/choose">Open an issue there</a>.</p>
+
+  <form id="report" novalidate>
+    <div class="field">
+      <label for="kind">What is this about?</label>
+      <select id="kind" name="kind"><option value="bug">A bug or crash</option><option value="idea">An idea or feature request</option><option value="question">A question</option></select>
+    </div>
+    <div class="field">
+      <label for="title">Title <span class="req">required</span></label>
+      <input id="title" name="title" maxlength="120" autocomplete="off" required placeholder="e.g. Feedwale closes when I open Settings">
+      <p class="err" data-for="title" role="alert"></p>
+    </div>
+    <div class="field">
+      <label for="description">What happened? <span class="req">required</span></label>
+      <textarea id="description" name="description" rows="7" maxlength="5000" required placeholder="What did you do, what did you expect, and what happened instead?"></textarea>
+      <p class="hint"><span id="dcount">0</span> / 5000</p>
+      <p class="err" data-for="description" role="alert"></p>
+    </div>
+    <div class="row">
+      <div class="field"><label for="appVersion">Feedwale version <span class="opt">optional</span></label><input id="appVersion" name="appVersion" maxlength="40" placeholder="Settings → About"></div>
+      <div class="field"><label for="windows">Windows version <span class="opt">optional</span></label><input id="windows" name="windows" maxlength="60" placeholder="e.g. Windows 11 24H2"></div>
+    </div>
+
+    <div class="field">
+      <label for="files">Screenshots or video <span class="opt">optional</span></label>
+      <input id="files" type="file" multiple accept="image/png,image/jpeg,image/webp,image/gif,video/mp4,video/webm,video/quicktime">
+      <p class="hint">Up to 4 files, 15 MB in total. PNG, JPG, WebP, GIF, MP4, WebM or MOV. Only the Feedwale team can open them, but don't include anything sensitive.</p>
+      <ul id="filelist" class="files" aria-live="polite"></ul>
+      <p class="err" data-for="files" role="alert"></p>
+    </div>
+
+    <fieldset class="contact">
+      <legend>Contact <span class="opt">optional</span></legend>
+      <p class="hint">Only if you'd like a reply. Your name and email are never shown in the public issue: they're kept in a private note that only the team can read.</p>
+      <div class="row">
+        <div class="field"><label for="name">Name</label><input id="name" name="name" maxlength="80" autocomplete="name"></div>
+        <div class="field"><label for="email">Email <span id="emailreq" class="req" hidden>required for private</span></label><input id="email" name="email" type="email" maxlength="120" autocomplete="email"><p class="err" data-for="email" role="alert"></p></div>
+      </div>
+      <label class="check"><input id="private" type="checkbox"> <span><strong>Keep this report private.</strong> It goes to a private tracker that only the team can see, instead of a public GitHub issue. Needs an email so we can reply.</span></label>
+    </fieldset>
+
+    <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
+
+    <div id="ts" class="ts"></div>
+    <p class="err" id="formerr" role="alert"></p>
+    <div class="actions"><button id="send" type="submit" class="btn">Send report</button><span id="progress" class="hint" aria-live="polite"></span></div>
+    <p class="hint small">This form uses Cloudflare Turnstile to stop spam, which sees your IP address and browser details. Public reports become GitHub issues. <a href="/privacy">Privacy policy</a>.</p>
+  </form>
+
+  <section id="done" class="done" hidden tabindex="-1" aria-live="polite"></section>
+</main>
+<footer><a href="/privacy">Privacy policy</a><a href="https://apps.microsoft.com/detail/9PK6146NBNNS">Microsoft Store</a><div style="margin-top:8px">© Kwisatz Haderach</div></footer>
+</div>
+<script src="/report-config.js"></script>
+<script src="/report.js" defer></script>
+</body>
+</html>
