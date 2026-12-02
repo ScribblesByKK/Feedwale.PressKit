@@ -1,0 +1,62 @@
+name: Bug report
+description: Something in Feedwale doesn't work the way it should
+labels: ["bug", "status: triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Feedwale better. **This tracker is public**: don't paste feed URLs that contain tokens or passwords, e-mail addresses, or file paths with your user name.
+  - type: input
+    id: version
+    attributes:
+      label: Feedwale version
+      description: Settings → About, or the Microsoft Store page.
+      placeholder: "1.2649.10.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and CPU
+      placeholder: "Windows 11 24H2, x64 (or Arm64)"
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options: [Sidebar (feeds and folders), Article list, Reader / article view, Refreshing feeds, Accounts / import / export, Settings, Summaries (AI), Install / update, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: A screenshot helps. Drag it into this box.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How bad is it?
+      options: [Feedwale crashes or freezes, I lose feeds or settings, A feature doesn't work, A feature is awkward but works, It just looks wrong]
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log or error text (optional)
+      description: Remove anything personal first.
+      render: text
