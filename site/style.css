@@ -45,3 +45,12 @@ footer a{color:var(--muted);margin-right:16px}
 
 .grid{margin-top:32px}
 .doc h1,.doc h2{line-height:1.25}
+
+.winget{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:6px}
+.winget-label{color:var(--muted);font-size:.9rem}
+.cmd{display:inline-flex;align-items:center;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 4px 4px 14px;gap:10px}
+.cmd code{font:.95rem/1.4 "Cascadia Mono",Consolas,ui-monospace,monospace;white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+.cmd .prompt{color:var(--muted);margin-right:6px;user-select:none}
+.copy{flex:none;font:inherit;font-size:.85rem;color:var(--fg);background:transparent;border:1px solid var(--line);border-radius:7px;padding:5px 12px;cursor:pointer}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+@media (max-width:560px){.cmd code{font-size:.85rem}}
