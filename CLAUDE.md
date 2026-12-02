@@ -1,6 +1,8 @@
 # Feedwale.PressKit
 
-Static site: `site/` is copied to `dist/` by `npm run build` (also renders `privacy-policy.md` to `/privacy/`).
+Static site: `site/` is copied to `dist/` by `npm run build`, which also renders `privacy-policy.md` to `/privacy/` and
+the home page in 26 languages from `site/index.template.html` + `locales/*.json` (see `locales/README.md`). Edit the
+template or the locale JSON, never `dist/`. Test a sample of RTL (`ar`, `ur`) and long-text (`ml`, `ta`, `fr`) pages at 390px and 1280px.
 
 ## Visual / browser testing
 

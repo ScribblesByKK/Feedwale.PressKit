@@ -1,0 +1,94 @@
+{
+ "slug": "de",
+ "tag": "de-de",
+ "dir": "ltr",
+ "ui": {
+  "features": "Funktionen",
+  "privacy": "Datenschutz",
+  "support": "Support",
+  "privacyPolicy": "Datenschutzerklärung",
+  "orWinget": "oder mit winget installieren",
+  "terminal": "Terminal",
+  "copyCmd": "winget-Befehl kopieren",
+  "copied": "Kopiert",
+  "close": "Schließen",
+  "prev": "Vorheriger Screenshot",
+  "next": "Nächster Screenshot",
+  "viewer": "Screenshot-Ansicht",
+  "carousel": "Feedwale-Screenshots",
+  "goTo": "Zu Folie {n}",
+  "prevSlide": "Vorherige Folie",
+  "nextSlide": "Nächste Folie",
+  "language": "Sprache",
+  "name": "Deutsch"
+ },
+ "slides": [
+  {
+   "eyebrow": "Dein Lesestoff, geordnet",
+   "title": "Alle deine Nachrichten an einem ruhigen Ort.",
+   "alt": "Alle deine Nachrichten an einem ruhigen Ort."
+  },
+  {
+   "eyebrow": "Leseansicht",
+   "title": "Lies die ganze Geschichte, direkt hier.",
+   "alt": "Lies die ganze Geschichte, direkt hier."
+  },
+  {
+   "eyebrow": "Zusammenfassungen auf deinem Gerät",
+   "title": "Das Wichtigste in Sekunden. Privat.",
+   "alt": "Das Wichtigste in Sekunden. Privat."
+  },
+  {
+   "eyebrow": "Synchronisierung",
+   "title": "Bring die Feeds mit, denen du schon folgst.",
+   "alt": "Bring die Feeds mit, denen du schon folgst."
+  },
+  {
+   "eyebrow": "Mach es zu deinem",
+   "title": "Hell, dunkel und elf Artikeldesigns.",
+   "alt": "Hell, dunkel und elf Artikeldesigns."
+  },
+  {
+   "eyebrow": "Für die Tastatur gemacht",
+   "title": "Lies den ganzen Tag mit einer Taste.",
+   "alt": "Lies den ganzen Tag mit einer Taste."
+  },
+  {
+   "eyebrow": "Jedes Fenster, jeder Bildschirm",
+   "title": "Breit oder schmal, es passt.",
+   "alt": "Breit oder schmal, es passt."
+  }
+ ],
+ "title": "Feedwale: Alle deine Nachrichten an einem ruhigen Ort.",
+ "description": "Ein schneller, kostenloser RSS-Reader für Windows 11 mit Leseansicht für vollständige Artikel, intelligenten Feeds und optionalen Zusammenfassungen auf dem Gerät. Nichts verlässt deinen PC.",
+ "hero": {
+  "h1": "Alle deine Nachrichten an einem ruhigen Ort.",
+  "p": "Ein schneller, kostenloser RSS-Reader für Windows 11 mit Leseansicht für vollständige Artikel, intelligenten Feeds und optionalen Zusammenfassungen auf dem Gerät. Nichts verlässt deinen PC."
+ },
+ "cards": [
+  {
+   "t": "Leseansicht",
+   "p": "Manche Feeds schicken nur einen Anreißer. Die Leseansicht holt den ganzen Artikel und zeigt ihn aufgeräumt: keine Werbung, keine Pop-ups, keine Cookie-Banner."
+  },
+  {
+   "t": "Zusammenfassungen auf deinem Gerät",
+   "p": "Fasse jeden Artikel mit einem KI-Modell zusammen, das auf der NPU, GPU oder CPU deines PCs läuft. Nichts, was du liest, geht in die Cloud."
+  },
+  {
+   "t": "Synchronisierung",
+   "p": "Behalte alles auf diesem PC oder synchronisiere mit dem Dienst, den du auf dem Handy nutzt. Importiere eine OPML-Datei aus jedem Reader in einem Schritt."
+  },
+  {
+   "t": "Mach es zu deinem",
+   "p": "Folgt deinem Windows-Design mit Mica, oder wähle dein eigenes. Wähle einen Schriftstil für Artikel und die Textgröße, die deinen Augen guttut."
+  },
+  {
+   "t": "Für die Tastatur gemacht",
+   "p": "Drücke die Leertaste zum Scrollen. Am Ende eines Artikels bringt sie dich zum nächsten ungelesenen, über alle Feeds hinweg."
+  },
+  {
+   "t": "Jedes Fenster, jeder Bildschirm",
+   "p": "Drei Bereiche auf einem großen Monitor. Zwei auf einem Laptop. In eine Ecke angedockt wird es zum fokussierten Reader mit einem Bereich und Zurück-Schaltfläche."
+  }
+ ]
+}

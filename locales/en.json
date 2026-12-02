@@ -1,0 +1,94 @@
+{
+ "slug": "en",
+ "tag": "en-in",
+ "dir": "ltr",
+ "ui": {
+  "features": "Features",
+  "privacy": "Privacy",
+  "support": "Support",
+  "privacyPolicy": "Privacy policy",
+  "orWinget": "or install with winget",
+  "terminal": "Terminal",
+  "copyCmd": "Copy winget command",
+  "copied": "Copied",
+  "close": "Close",
+  "prev": "Previous screenshot",
+  "next": "Next screenshot",
+  "viewer": "Screenshot viewer",
+  "carousel": "Feedwale screenshots",
+  "goTo": "Go to slide {n}",
+  "prevSlide": "Previous slide",
+  "nextSlide": "Next slide",
+  "language": "Language",
+  "name": "English"
+ },
+ "slides": [
+  {
+   "eyebrow": "Your reading, organized",
+   "title": "All your news in one calm place.",
+   "alt": "Overview: sidebar, article list and reader"
+  },
+  {
+   "eyebrow": "Reader view",
+   "title": "Read the whole story, right here.",
+   "alt": "Reader view showing a full article"
+  },
+  {
+   "eyebrow": "Summaries on your device",
+   "title": "Get the gist in seconds. Privately.",
+   "alt": "On-device article summary"
+  },
+  {
+   "eyebrow": "Sync",
+   "title": "Bring the feeds you already follow.",
+   "alt": "Sync accounts"
+  },
+  {
+   "eyebrow": "Make it yours",
+   "title": "Light, dark, and eleven article themes.",
+   "alt": "Dark theme with article styles"
+  },
+  {
+   "eyebrow": "Made for the keyboard",
+   "title": "Read the whole day with one key.",
+   "alt": "Keyboard shortcuts"
+  },
+  {
+   "eyebrow": "Any window, any screen",
+   "title": "Wide or narrow, it fits.",
+   "alt": "Adaptive layout in a narrow window"
+  }
+ ],
+ "title": "Feedwale: a fast, free RSS reader for Windows 11",
+ "description": "Feedwale is a fast, free RSS reader for Windows 11 with reader view, on-device AI summaries, and sync with Feedbin, FreshRSS, Miniflux, Inoreader and more.",
+ "hero": {
+  "h1": "All your news in one calm place.",
+  "p": "A fast, free RSS reader for Windows 11. Full articles in reader view, summaries that never leave your PC, and sync with the services you already use."
+ },
+ "cards": [
+  {
+   "t": "Reader view by default",
+   "p": "Every article opens as the full, clean story from its web page: no ads, no pop-ups."
+  },
+  {
+   "t": "Private on-device summaries",
+   "p": "Phi Silica or Foundry Local run on your NPU, GPU or CPU. Article text never goes to the cloud."
+  },
+  {
+   "t": "Sync or go local",
+   "p": "On My PC, Feedbin, FreshRSS, Miniflux, Inoreader, NewsBlur, BazQux Reader and The Old Reader, side by side."
+  },
+  {
+   "t": "Keyboard first",
+   "p": "Space scrolls, then jumps to the next unread article. Familiar single-key shortcuts throughout."
+  },
+  {
+   "t": "Themes and Fluent design",
+   "p": "Follows Windows light and dark, with eleven article themes and smooth motion."
+  },
+  {
+   "t": "No tracking",
+   "p": "No analytics, ads or servers. Your subscriptions stay on your PC. <a href=\"/privacy\">Read the policy.</a>"
+  }
+ ]
+}

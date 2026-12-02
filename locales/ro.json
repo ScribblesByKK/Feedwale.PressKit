@@ -1,0 +1,94 @@
+{
+ "slug": "ro",
+ "tag": "ro-ro",
+ "dir": "ltr",
+ "ui": {
+  "features": "Funcții",
+  "privacy": "Confidențialitate",
+  "support": "Asistență",
+  "privacyPolicy": "Politica de confidențialitate",
+  "orWinget": "sau instalează cu winget",
+  "terminal": "Terminal",
+  "copyCmd": "Copiază comanda winget",
+  "copied": "Copiat",
+  "close": "Închide",
+  "prev": "Captura anterioară",
+  "next": "Captura următoare",
+  "viewer": "Vizualizator de capturi de ecran",
+  "carousel": "Capturi de ecran Feedwale",
+  "goTo": "Mergi la diapozitivul {n}",
+  "prevSlide": "Diapozitivul anterior",
+  "nextSlide": "Diapozitivul următor",
+  "language": "Limbă",
+  "name": "Română"
+ },
+ "slides": [
+  {
+   "eyebrow": "Lecturile tale, organizate",
+   "title": "Toate știrile tale într-un loc liniștit.",
+   "alt": "Toate știrile tale într-un loc liniștit."
+  },
+  {
+   "eyebrow": "Vizualizare de citire",
+   "title": "Citește toată povestea, chiar aici.",
+   "alt": "Citește toată povestea, chiar aici."
+  },
+  {
+   "eyebrow": "Rezumate pe dispozitivul tău",
+   "title": "Esențialul în câteva secunde. În privat.",
+   "alt": "Esențialul în câteva secunde. În privat."
+  },
+  {
+   "eyebrow": "Sincronizare",
+   "title": "Adu fluxurile pe care le urmărești deja.",
+   "alt": "Adu fluxurile pe care le urmărești deja."
+  },
+  {
+   "eyebrow": "Fă-l al tău",
+   "title": "Luminos, întunecat și unsprezece teme de articol.",
+   "alt": "Luminos, întunecat și unsprezece teme de articol."
+  },
+  {
+   "eyebrow": "Făcut pentru tastatură",
+   "title": "Citește toată ziua cu o singură tastă.",
+   "alt": "Citește toată ziua cu o singură tastă."
+  },
+  {
+   "eyebrow": "Orice fereastră, orice ecran",
+   "title": "Lată sau îngustă, se potrivește.",
+   "alt": "Lată sau îngustă, se potrivește."
+  }
+ ],
+ "title": "Feedwale: Toate știrile tale într-un loc liniștit.",
+ "description": "Un cititor RSS rapid și gratuit pentru Windows 11, cu vizualizare completă a articolelor, fluxuri inteligente și rezumate opționale pe dispozitiv. Nimic nu părăsește computerul tău.",
+ "hero": {
+  "h1": "Toate știrile tale într-un loc liniștit.",
+  "p": "Un cititor RSS rapid și gratuit pentru Windows 11, cu vizualizare completă a articolelor, fluxuri inteligente și rezumate opționale pe dispozitiv. Nimic nu părăsește computerul tău."
+ },
+ "cards": [
+  {
+   "t": "Vizualizare de citire",
+   "p": "Unele fluxuri trimit doar un fragment. Vizualizarea de citire aduce articolul complet și îl arată curat: fără reclame, fără ferestre pop-up, fără bannere de cookie-uri."
+  },
+  {
+   "t": "Rezumate pe dispozitivul tău",
+   "p": "Rezumă orice articol cu un model AI care rulează pe NPU, GPU sau CPU-ul PC-ului tău. Nimic din ce citești nu ajunge în cloud."
+  },
+  {
+   "t": "Sincronizare",
+   "p": "Păstrează totul pe acest PC sau sincronizează cu serviciul pe care îl folosești pe telefon. Importă un fișier OPML din orice cititor într-un singur pas."
+  },
+  {
+   "t": "Fă-l al tău",
+   "p": "Urmează tema Windows cu Mica sau alege-o pe a ta. Alege un stil de text pentru articole și dimensiunea care îți odihnește ochii."
+  },
+  {
+   "t": "Făcut pentru tastatură",
+   "p": "Apasă Spațiu pentru a derula. La finalul unui articol, Spațiu te duce la următorul necitit, din toate fluxurile."
+  },
+  {
+   "t": "Orice fereastră, orice ecran",
+   "p": "Trei panouri pe un monitor mare. Două pe un laptop. Fixează-l într-un colț și devine un cititor cu un singur panou și buton Înapoi."
+  }
+ ]
+}

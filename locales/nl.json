@@ -1,0 +1,94 @@
+{
+ "slug": "nl",
+ "tag": "nl-nl",
+ "dir": "ltr",
+ "ui": {
+  "features": "Functies",
+  "privacy": "Privacy",
+  "support": "Ondersteuning",
+  "privacyPolicy": "Privacybeleid",
+  "orWinget": "of installeer met winget",
+  "terminal": "Terminal",
+  "copyCmd": "winget-opdracht kopiëren",
+  "copied": "Gekopieerd",
+  "close": "Sluiten",
+  "prev": "Vorige schermafbeelding",
+  "next": "Volgende schermafbeelding",
+  "viewer": "Schermafbeeldingenviewer",
+  "carousel": "Feedwale-schermafbeeldingen",
+  "goTo": "Ga naar dia {n}",
+  "prevSlide": "Vorige dia",
+  "nextSlide": "Volgende dia",
+  "language": "Taal",
+  "name": "Nederlands"
+ },
+ "slides": [
+  {
+   "eyebrow": "Je leesvoer, georganiseerd",
+   "title": "Al je nieuws op één rustige plek.",
+   "alt": "Al je nieuws op één rustige plek."
+  },
+  {
+   "eyebrow": "Leesweergave",
+   "title": "Lees het hele verhaal, hier.",
+   "alt": "Lees het hele verhaal, hier."
+  },
+  {
+   "eyebrow": "Samenvattingen op je apparaat",
+   "title": "De kern in een paar seconden. Privé.",
+   "alt": "De kern in een paar seconden. Privé."
+  },
+  {
+   "eyebrow": "Synchronisatie",
+   "title": "Neem de feeds mee die je al volgt.",
+   "alt": "Neem de feeds mee die je al volgt."
+  },
+  {
+   "eyebrow": "Maak het helemaal van jou",
+   "title": "Licht, donker en elf artikelthema’s.",
+   "alt": "Licht, donker en elf artikelthema’s."
+  },
+  {
+   "eyebrow": "Gemaakt voor het toetsenbord",
+   "title": "Lees de hele dag met één toets.",
+   "alt": "Lees de hele dag met één toets."
+  },
+  {
+   "eyebrow": "Elk venster, elk scherm",
+   "title": "Breed of smal, het past.",
+   "alt": "Breed of smal, het past."
+  }
+ ],
+ "title": "Feedwale: Al je nieuws op één rustige plek.",
+ "description": "Een snelle, gratis RSS-reader voor Windows 11 met volledige artikelen in de leesweergave, slimme feeds en optionele samenvattingen op het apparaat. Niets verlaat je pc.",
+ "hero": {
+  "h1": "Al je nieuws op één rustige plek.",
+  "p": "Een snelle, gratis RSS-reader voor Windows 11 met volledige artikelen in de leesweergave, slimme feeds en optionele samenvattingen op het apparaat. Niets verlaat je pc."
+ },
+ "cards": [
+  {
+   "t": "Leesweergave",
+   "p": "Sommige feeds sturen alleen een voorproefje. De leesweergave haalt het volledige artikel op en toont het opgeruimd: geen advertenties, geen pop-ups, geen cookiebanners."
+  },
+  {
+   "t": "Samenvattingen op je apparaat",
+   "p": "Vat elk artikel samen met een AI-model dat draait op de NPU, GPU of CPU van je pc. Niets wat je leest gaat naar de cloud."
+  },
+  {
+   "t": "Synchronisatie",
+   "p": "Houd alles op deze pc, of synchroniseer met de dienst die je op je telefoon gebruikt. Importeer een OPML-bestand uit elke lezer in één stap."
+  },
+  {
+   "t": "Maak het helemaal van jou",
+   "p": "Volgt je Windows-thema met Mica, of kies je eigen. Kies een letterstijl voor artikelen en de tekstgrootte die prettig is voor je ogen."
+  },
+  {
+   "t": "Gemaakt voor het toetsenbord",
+   "p": "Druk op de spatiebalk om te scrollen. Aan het eind van een artikel brengt de spatiebalk je naar het volgende ongelezen artikel, in alle feeds."
+  },
+  {
+   "t": "Elk venster, elk scherm",
+   "p": "Drie deelvensters op een groot scherm. Twee op een laptop. Klik het in een hoek en het wordt een gefocuste lezer met één deelvenster en een terugknop."
+  }
+ ]
+}

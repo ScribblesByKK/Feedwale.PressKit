@@ -1,0 +1,94 @@
+{
+ "slug": "es",
+ "tag": "es-es",
+ "dir": "ltr",
+ "ui": {
+  "features": "Funciones",
+  "privacy": "Privacidad",
+  "support": "Soporte",
+  "privacyPolicy": "Política de privacidad",
+  "orWinget": "o instala con winget",
+  "terminal": "Terminal",
+  "copyCmd": "Copiar comando de winget",
+  "copied": "Copiado",
+  "close": "Cerrar",
+  "prev": "Captura anterior",
+  "next": "Captura siguiente",
+  "viewer": "Visor de capturas",
+  "carousel": "Capturas de Feedwale",
+  "goTo": "Ir a la diapositiva {n}",
+  "prevSlide": "Diapositiva anterior",
+  "nextSlide": "Diapositiva siguiente",
+  "language": "Idioma",
+  "name": "Español"
+ },
+ "slides": [
+  {
+   "eyebrow": "Tus lecturas, en orden",
+   "title": "Todas tus noticias en un lugar tranquilo.",
+   "alt": "Todas tus noticias en un lugar tranquilo."
+  },
+  {
+   "eyebrow": "Vista de lectura",
+   "title": "Lee la historia completa, aquí mismo.",
+   "alt": "Lee la historia completa, aquí mismo."
+  },
+  {
+   "eyebrow": "Resúmenes en tu dispositivo",
+   "title": "Lo esencial en segundos. En privado.",
+   "alt": "Lo esencial en segundos. En privado."
+  },
+  {
+   "eyebrow": "Sincronización",
+   "title": "Trae los feeds que ya sigues.",
+   "alt": "Trae los feeds que ya sigues."
+  },
+  {
+   "eyebrow": "Hazlo tuyo",
+   "title": "Claro, oscuro y once temas de artículo.",
+   "alt": "Claro, oscuro y once temas de artículo."
+  },
+  {
+   "eyebrow": "Hecho para el teclado",
+   "title": "Lee todo el día con una sola tecla.",
+   "alt": "Lee todo el día con una sola tecla."
+  },
+  {
+   "eyebrow": "Cualquier ventana, cualquier pantalla",
+   "title": "Ancha o estrecha, se adapta.",
+   "alt": "Ancha o estrecha, se adapta."
+  }
+ ],
+ "title": "Feedwale: Todas tus noticias en un lugar tranquilo.",
+ "description": "Un lector de RSS rápido y gratuito para Windows 11 con vista de lectura del artículo completo, fuentes inteligentes y resúmenes opcionales en el dispositivo. Nada sale de tu PC.",
+ "hero": {
+  "h1": "Todas tus noticias en un lugar tranquilo.",
+  "p": "Un lector de RSS rápido y gratuito para Windows 11 con vista de lectura del artículo completo, fuentes inteligentes y resúmenes opcionales en el dispositivo. Nada sale de tu PC."
+ },
+ "cards": [
+  {
+   "t": "Vista de lectura",
+   "p": "Algunos feeds solo envían un adelanto. La vista de lectura obtiene el artículo completo y lo muestra limpio: sin anuncios, sin ventanas emergentes, sin avisos de cookies."
+  },
+  {
+   "t": "Resúmenes en tu dispositivo",
+   "p": "Resume cualquier artículo con un modelo de IA que se ejecuta en la NPU, la GPU o la CPU de tu PC. Nada de lo que lees se envía a la nube."
+  },
+  {
+   "t": "Sincronización",
+   "p": "Guarda todo en este PC o sincroniza con el servicio que usas en el móvil. Importa un archivo OPML de cualquier lector en un solo paso."
+  },
+  {
+   "t": "Hazlo tuyo",
+   "p": "Sigue el tema de Windows con Mica, o elige el tuyo. Escoge un estilo tipográfico para los artículos y el tamaño de texto que mejor te siente."
+  },
+  {
+   "t": "Hecho para el teclado",
+   "p": "Pulsa Espacio para desplazarte. Al final de un artículo, Espacio te lleva al siguiente no leído, en todos los feeds."
+  },
+  {
+   "t": "Cualquier ventana, cualquier pantalla",
+   "p": "Tres paneles en un monitor grande. Dos en un portátil. Ánclala en una esquina y se convierte en un lector de un solo panel con botón Atrás."
+  }
+ ]
+}

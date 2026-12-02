@@ -1,0 +1,94 @@
+{
+ "slug": "fr",
+ "tag": "fr-fr",
+ "dir": "ltr",
+ "ui": {
+  "features": "Fonctionnalités",
+  "privacy": "Confidentialité",
+  "support": "Assistance",
+  "privacyPolicy": "Politique de confidentialité",
+  "orWinget": "ou installez avec winget",
+  "terminal": "Terminal",
+  "copyCmd": "Copier la commande winget",
+  "copied": "Copié",
+  "close": "Fermer",
+  "prev": "Capture précédente",
+  "next": "Capture suivante",
+  "viewer": "Visionneuse de captures",
+  "carousel": "Captures d’écran de Feedwale",
+  "goTo": "Aller à la diapositive {n}",
+  "prevSlide": "Diapositive précédente",
+  "nextSlide": "Diapositive suivante",
+  "language": "Langue",
+  "name": "Français"
+ },
+ "slides": [
+  {
+   "eyebrow": "Vos lectures, bien rangées",
+   "title": "Toute votre actualité dans un endroit paisible.",
+   "alt": "Toute votre actualité dans un endroit paisible."
+  },
+  {
+   "eyebrow": "Mode lecture",
+   "title": "Lisez l’article en entier, ici même.",
+   "alt": "Lisez l’article en entier, ici même."
+  },
+  {
+   "eyebrow": "Des résumés sur votre appareil",
+   "title": "L’essentiel en quelques secondes. En privé.",
+   "alt": "L’essentiel en quelques secondes. En privé."
+  },
+  {
+   "eyebrow": "Synchronisation",
+   "title": "Apportez les flux que vous suivez déjà.",
+   "alt": "Apportez les flux que vous suivez déjà."
+  },
+  {
+   "eyebrow": "À votre image",
+   "title": "Clair, sombre et onze thèmes d’article.",
+   "alt": "Clair, sombre et onze thèmes d’article."
+  },
+  {
+   "eyebrow": "Pensé pour le clavier",
+   "title": "Lisez toute la journée avec une seule touche.",
+   "alt": "Lisez toute la journée avec une seule touche."
+  },
+  {
+   "eyebrow": "Toute fenêtre, tout écran",
+   "title": "Large ou étroite, ça s’adapte.",
+   "alt": "Large ou étroite, ça s’adapte."
+  }
+ ],
+ "title": "Feedwale: Toute votre actualité dans un endroit paisible.",
+ "description": "Un lecteur RSS rapide et gratuit pour Windows 11, avec mode lecture complet, flux intelligents et résumés optionnels sur l'appareil. Rien ne quitte votre PC.",
+ "hero": {
+  "h1": "Toute votre actualité dans un endroit paisible.",
+  "p": "Un lecteur RSS rapide et gratuit pour Windows 11, avec mode lecture complet, flux intelligents et résumés optionnels sur l'appareil. Rien ne quitte votre PC."
+ },
+ "cards": [
+  {
+   "t": "Mode lecture",
+   "p": "Certains flux n’envoient qu’un extrait. Le mode lecture récupère l’article complet et l’affiche proprement : ni publicités, ni pop-ups, ni bannières de cookies."
+  },
+  {
+   "t": "Des résumés sur votre appareil",
+   "p": "Résumez n’importe quel article avec un modèle d’IA qui s’exécute sur le NPU, le GPU ou le CPU de votre PC. Rien de ce que vous lisez n’est envoyé dans le cloud."
+  },
+  {
+   "t": "Synchronisation",
+   "p": "Gardez tout sur ce PC, ou synchronisez avec le service que vous utilisez sur votre téléphone. Importez un fichier OPML de n’importe quel lecteur en une étape."
+  },
+  {
+   "t": "À votre image",
+   "p": "Suit le thème de Windows avec Mica, ou choisissez le vôtre. Choisissez un style typographique et la taille de texte qui convient à vos yeux."
+  },
+  {
+   "t": "Pensé pour le clavier",
+   "p": "Appuyez sur Espace pour faire défiler. À la fin d’un article, Espace vous amène au prochain non lu, tous flux confondus."
+  },
+  {
+   "t": "Toute fenêtre, tout écran",
+   "p": "Trois volets sur un grand écran. Deux sur un portable. Ancrez-la dans un coin et elle devient un lecteur à un volet, avec un bouton Retour."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "id",
+ "tag": "id-id",
+ "dir": "ltr",
+ "ui": {
+  "features": "Fitur",
+  "privacy": "Privasi",
+  "support": "Dukungan",
+  "privacyPolicy": "Kebijakan privasi",
+  "orWinget": "atau instal dengan winget",
+  "terminal": "Terminal",
+  "copyCmd": "Salin perintah winget",
+  "copied": "Tersalin",
+  "close": "Tutup",
+  "prev": "Tangkapan layar sebelumnya",
+  "next": "Tangkapan layar berikutnya",
+  "viewer": "Penampil tangkapan layar",
+  "carousel": "Tangkapan layar Feedwale",
+  "goTo": "Buka slide {n}",
+  "prevSlide": "Slide sebelumnya",
+  "nextSlide": "Slide berikutnya",
+  "language": "Bahasa",
+  "name": "Bahasa Indonesia"
+ },
+ "slides": [
+  {
+   "eyebrow": "Bacaan Anda, tertata",
+   "title": "Semua berita Anda di satu tempat yang tenang.",
+   "alt": "Semua berita Anda di satu tempat yang tenang."
+  },
+  {
+   "eyebrow": "Tampilan baca",
+   "title": "Baca cerita lengkapnya, langsung di sini.",
+   "alt": "Baca cerita lengkapnya, langsung di sini."
+  },
+  {
+   "eyebrow": "Ringkasan di perangkat Anda",
+   "title": "Intinya dalam hitungan detik. Secara privat.",
+   "alt": "Intinya dalam hitungan detik. Secara privat."
+  },
+  {
+   "eyebrow": "Sinkronisasi",
+   "title": "Bawa feed yang sudah Anda ikuti.",
+   "alt": "Bawa feed yang sudah Anda ikuti."
+  },
+  {
+   "eyebrow": "Sesuaikan sesuka Anda",
+   "title": "Terang, gelap, dan sebelas tema artikel.",
+   "alt": "Terang, gelap, dan sebelas tema artikel."
+  },
+  {
+   "eyebrow": "Dibuat untuk keyboard",
+   "title": "Membaca seharian dengan satu tombol.",
+   "alt": "Membaca seharian dengan satu tombol."
+  },
+  {
+   "eyebrow": "Jendela apa pun, layar apa pun",
+   "title": "Lebar atau sempit, tetap pas.",
+   "alt": "Lebar atau sempit, tetap pas."
+  }
+ ],
+ "title": "Feedwale: Semua berita Anda di satu tempat yang tenang.",
+ "description": "Pembaca RSS yang cepat dan gratis untuk Windows 11 dengan tampilan baca artikel lengkap, feed pintar, dan ringkasan opsional di perangkat. Tidak ada yang meninggalkan PC Anda.",
+ "hero": {
+  "h1": "Semua berita Anda di satu tempat yang tenang.",
+  "p": "Pembaca RSS yang cepat dan gratis untuk Windows 11 dengan tampilan baca artikel lengkap, feed pintar, dan ringkasan opsional di perangkat. Tidak ada yang meninggalkan PC Anda."
+ },
+ "cards": [
+  {
+   "t": "Tampilan baca",
+   "p": "Beberapa feed hanya mengirim cuplikan. Tampilan baca mengambil artikel lengkap dan menampilkannya bersih: tanpa iklan, tanpa popup, tanpa banner cookie."
+  },
+  {
+   "t": "Ringkasan di perangkat Anda",
+   "p": "Ringkas artikel apa pun dengan model AI yang berjalan di NPU, GPU, atau CPU PC Anda. Tidak ada yang Anda baca yang dikirim ke cloud."
+  },
+  {
+   "t": "Sinkronisasi",
+   "p": "Simpan semuanya di PC ini, atau sinkronkan dengan layanan yang Anda pakai di ponsel. Impor file OPML dari pembaca mana pun dalam satu langkah."
+  },
+  {
+   "t": "Sesuaikan sesuka Anda",
+   "p": "Mengikuti tema Windows Anda dengan Mica, atau pilih sendiri. Pilih gaya huruf untuk artikel dan ukuran teks yang nyaman di mata."
+  },
+  {
+   "t": "Dibuat untuk keyboard",
+   "p": "Tekan Spasi untuk menggulir. Di akhir artikel, Spasi membawa Anda ke artikel belum dibaca berikutnya, di semua feed."
+  },
+  {
+   "t": "Jendela apa pun, layar apa pun",
+   "p": "Tiga panel di monitor besar. Dua di laptop. Tempelkan ke sudut dan aplikasi menjadi pembaca satu panel yang fokus, dengan tombol kembali."
+  }
+ ]
+}

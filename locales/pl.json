@@ -1,0 +1,94 @@
+{
+ "slug": "pl",
+ "tag": "pl-pl",
+ "dir": "ltr",
+ "ui": {
+  "features": "Funkcje",
+  "privacy": "Prywatność",
+  "support": "Pomoc techniczna",
+  "privacyPolicy": "Polityka prywatności",
+  "orWinget": "lub zainstaluj za pomocą winget",
+  "terminal": "Terminal",
+  "copyCmd": "Kopiuj polecenie winget",
+  "copied": "Skopiowano",
+  "close": "Zamknij",
+  "prev": "Poprzedni zrzut ekranu",
+  "next": "Następny zrzut ekranu",
+  "viewer": "Przeglądarka zrzutów ekranu",
+  "carousel": "Zrzuty ekranu Feedwale",
+  "goTo": "Przejdź do slajdu {n}",
+  "prevSlide": "Poprzedni slajd",
+  "nextSlide": "Następny slajd",
+  "language": "Język",
+  "name": "Polski"
+ },
+ "slides": [
+  {
+   "eyebrow": "Twoje lektury, uporządkowane",
+   "title": "Wszystkie wiadomości w jednym spokojnym miejscu.",
+   "alt": "Wszystkie wiadomości w jednym spokojnym miejscu."
+  },
+  {
+   "eyebrow": "Widok czytania",
+   "title": "Przeczytaj całą historię, tutaj.",
+   "alt": "Przeczytaj całą historię, tutaj."
+  },
+  {
+   "eyebrow": "Podsumowania na Twoim urządzeniu",
+   "title": "Sedno w kilka sekund. Prywatnie.",
+   "alt": "Sedno w kilka sekund. Prywatnie."
+  },
+  {
+   "eyebrow": "Synchronizacja",
+   "title": "Zabierz ze sobą kanały, które już śledzisz.",
+   "alt": "Zabierz ze sobą kanały, które już śledzisz."
+  },
+  {
+   "eyebrow": "Na Twój sposób",
+   "title": "Jasny, ciemny i jedenaście motywów artykułów.",
+   "alt": "Jasny, ciemny i jedenaście motywów artykułów."
+  },
+  {
+   "eyebrow": "Stworzony dla klawiatury",
+   "title": "Czytaj cały dzień jednym klawiszem.",
+   "alt": "Czytaj cały dzień jednym klawiszem."
+  },
+  {
+   "eyebrow": "Każde okno, każdy ekran",
+   "title": "Szeroko czy wąsko — pasuje.",
+   "alt": "Szeroko czy wąsko — pasuje."
+  }
+ ],
+ "title": "Feedwale: Wszystkie wiadomości w jednym spokojnym miejscu.",
+ "description": "Szybki, darmowy czytnik RSS dla Windows 11 z pełnym widokiem artykułów, inteligentnymi kanałami i opcjonalnymi podsumowaniami na urządzeniu. Nic nie opuszcza Twojego komputera.",
+ "hero": {
+  "h1": "Wszystkie wiadomości w jednym spokojnym miejscu.",
+  "p": "Szybki, darmowy czytnik RSS dla Windows 11 z pełnym widokiem artykułów, inteligentnymi kanałami i opcjonalnymi podsumowaniami na urządzeniu. Nic nie opuszcza Twojego komputera."
+ },
+ "cards": [
+  {
+   "t": "Widok czytania",
+   "p": "Niektóre kanały wysyłają tylko zajawkę. Widok czytania pobiera cały artykuł i pokazuje go czysto: bez reklam, wyskakujących okienek i banerów o plikach cookie."
+  },
+  {
+   "t": "Podsumowania na Twoim urządzeniu",
+   "p": "Podsumuj dowolny artykuł modelem AI działającym na NPU, GPU lub CPU Twojego komputera. Nic, co czytasz, nie trafia do chmury."
+  },
+  {
+   "t": "Synchronizacja",
+   "p": "Trzymaj wszystko na tym komputerze albo synchronizuj z usługą z telefonu. Zaimportuj plik OPML z dowolnego czytnika w jednym kroku."
+  },
+  {
+   "t": "Na Twój sposób",
+   "p": "Dopasowuje się do motywu Windows z Mica albo wybierz własny. Wybierz styl czcionki artykułów i rozmiar tekstu wygodny dla oczu."
+  },
+  {
+   "t": "Stworzony dla klawiatury",
+   "p": "Naciśnij spację, by przewijać. Na końcu artykułu spacja przenosi do następnego nieprzeczytanego, we wszystkich kanałach."
+  },
+  {
+   "t": "Każde okno, każdy ekran",
+   "p": "Trzy panele na dużym monitorze. Dwa na laptopie. Przyciągnij do rogu, a stanie się skupionym czytnikiem z jednym panelem i przyciskiem Wstecz."
+  }
+ ]
+}

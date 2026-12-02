@@ -1,0 +1,94 @@
+{
+ "slug": "hu",
+ "tag": "hu-hu",
+ "dir": "ltr",
+ "ui": {
+  "features": "Funkciók",
+  "privacy": "Adatvédelem",
+  "support": "Támogatás",
+  "privacyPolicy": "Adatvédelmi irányelvek",
+  "orWinget": "vagy telepítés a winget segítségével",
+  "terminal": "Terminál",
+  "copyCmd": "winget-parancs másolása",
+  "copied": "Másolva",
+  "close": "Bezárás",
+  "prev": "Előző képernyőkép",
+  "next": "Következő képernyőkép",
+  "viewer": "Képernyőkép-megjelenítő",
+  "carousel": "Feedwale képernyőképek",
+  "goTo": "Ugrás a(z) {n}. diára",
+  "prevSlide": "Előző dia",
+  "nextSlide": "Következő dia",
+  "language": "Nyelv",
+  "name": "Magyar"
+ },
+ "slides": [
+  {
+   "eyebrow": "Az olvasnivalód, rendben",
+   "title": "Minden híred egy nyugodt helyen.",
+   "alt": "Minden híred egy nyugodt helyen."
+  },
+  {
+   "eyebrow": "Olvasó nézet",
+   "title": "Olvasd el a teljes történetet, itt.",
+   "alt": "Olvasd el a teljes történetet, itt."
+  },
+  {
+   "eyebrow": "Összefoglalók az eszközödön",
+   "title": "A lényeg másodpercek alatt. Privát módon.",
+   "alt": "A lényeg másodpercek alatt. Privát módon."
+  },
+  {
+   "eyebrow": "Szinkronizálás",
+   "title": "Hozd magaddal a már követett hírcsatornáidat.",
+   "alt": "Hozd magaddal a már követett hírcsatornáidat."
+  },
+  {
+   "eyebrow": "Legyen a tiéd",
+   "title": "Világos, sötét és tizenegy cikktéma.",
+   "alt": "Világos, sötét és tizenegy cikktéma."
+  },
+  {
+   "eyebrow": "A billentyűzethez készült",
+   "title": "Olvass egész nap egyetlen billentyűvel.",
+   "alt": "Olvass egész nap egyetlen billentyűvel."
+  },
+  {
+   "eyebrow": "Bármilyen ablak, bármilyen képernyő",
+   "title": "Szélesen vagy keskenyen, mindig illik.",
+   "alt": "Szélesen vagy keskenyen, mindig illik."
+  }
+ ],
+ "title": "Feedwale: Minden híred egy nyugodt helyen.",
+ "description": "Gyors, ingyenes RSS-olvasó Windows 11-hez, teljes cikk olvasónézettel, okos hírforrásokkal és opcionális, eszközön futó összefoglalókkal. Semmi sem hagyja el a számítógépet.",
+ "hero": {
+  "h1": "Minden híred egy nyugodt helyen.",
+  "p": "Gyors, ingyenes RSS-olvasó Windows 11-hez, teljes cikk olvasónézettel, okos hírforrásokkal és opcionális, eszközön futó összefoglalókkal. Semmi sem hagyja el a számítógépet."
+ },
+ "cards": [
+  {
+   "t": "Olvasó nézet",
+   "p": "Egyes hírcsatornák csak egy előzetest küldenek. Az olvasó nézet lekéri a teljes cikket, és tisztán mutatja: reklámok, előugró ablakok és sütiértesítések nélkül."
+  },
+  {
+   "t": "Összefoglalók az eszközödön",
+   "p": "Foglald össze bármelyik cikket egy MI-modellel, amely a géped NPU-ján, GPU-ján vagy CPU-ján fut. Semmi sem kerül a felhőbe abból, amit olvasol."
+  },
+  {
+   "t": "Szinkronizálás",
+   "p": "Tarts mindent ezen a gépen, vagy szinkronizálj a telefonodon használt szolgáltatással. Importálj OPML-fájlt bármely olvasóból egyetlen lépésben."
+  },
+  {
+   "t": "Legyen a tiéd",
+   "p": "Követi a Windows témáját Micával, vagy válassz sajátot. Válassz betűstílust a cikkekhez, és a szemednek kellemes szövegméretet."
+  },
+  {
+   "t": "A billentyűzethez készült",
+   "p": "Görgetéshez nyomd meg a szóközt. A cikk végén a szóköz a következő olvasatlanra visz, az összes hírcsatornán át."
+  },
+  {
+   "t": "Bármilyen ablak, bármilyen képernyő",
+   "p": "Három panel nagy monitoron. Kettő laptopon. Igazítsd egy sarokba, és egypaneles, fókuszált olvasóvá válik Vissza gombbal."
+  }
+ ]
+}
